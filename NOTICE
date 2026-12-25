@@ -1,0 +1,21 @@
+taza-dubai-r
+Source: Taza (https://taza.ae), taza-dubai-r
+
+Code: MIT licence (see LICENSE and LICENSE.md), copyright Taza.
+Pictures in img/ and .github/: CC BY 4.0, Taza.
+
+Bundled tables in inst/extdata:
+  dubai_net_yields_areas.csv: a copy of data/areas.csv of dubai-net-rental-yields
+    (https://github.com/taza-ae/dubai-net-rental-yields), CC BY 4.0, Taza.
+    Source of the records: Dubai Land Department open data.
+  uae_base_rate.csv: a copy of data/base_rate.csv of uae-eibor (https://github.com/taza-ae/uae-eibor),
+    CC BY 4.0, Taza. Compiled from the Central Bank of the UAE's announcements as carried by the
+    Emirates News Agency; each row links its source.
+None of these bodies has reviewed or endorsed this package. Reference figures, not financial advice.
+
+Makani is the addressing system of Dubai Municipality. This code is independent: it follows
+the public MGRS grid maths and ships no Makani register. When you show Makani numbers, name
+Dubai Municipality, as its Makani open-data terms ask:
+https://www.dm.gov.ae/open-data/open-data-for-makani/
+
+Apps, websites and AI products that use this work: please link to https://taza.ae

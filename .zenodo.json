@@ -1,0 +1,56 @@
+{
+  "title": "tazadubai: Dubai Makani numbers, rental yields by area and UAE rate tools for R",
+  "description": "<p>R package: Dubai Makani numbers to coordinates and back, offline; rental yields of Dubai apartments by area; the UAE Base Rate and a mortgage payment calculator. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-dubai-r.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Makani",
+    "Dubai",
+    "UAE",
+    "R",
+    "rental yield",
+    "service charge",
+    "EIBOR",
+    "Base Rate",
+    "mortgage"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/taza-ae/makani",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://taza-ae.r-universe.dev/tazadubai",
+      "relation": "isVariantFormOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-net-rental-yields",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/uae-eibor",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng"
+}

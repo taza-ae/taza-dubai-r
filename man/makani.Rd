@@ -75,5 +75,5 @@ makani_decode("30032 95320")
 makani_decode("11054 43089")$ambiguous
 }
 \references{
-Taza Open Data: \url{https://taza.ae/open-data/}
+Taza: \url{https://taza.ae/}, open data and tools: \url{https://taza.ae/open-data/}
 }

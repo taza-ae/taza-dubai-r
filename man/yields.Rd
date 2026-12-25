@@ -65,5 +65,5 @@ dubai_net_yield(1500000, 110000, 950, 17.55)
 head(dubai_areas_yields())
 }
 \references{
-Taza Open Data: \url{https://taza.ae/open-data/}
+Taza: \url{https://taza.ae/}, open data and tools: \url{https://taza.ae/open-data/}
 }

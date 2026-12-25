@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), taza-dubai-r. If you use this software in research, please cite it as below."
+type: software
+title: "tazadubai: Dubai Makani numbers, rental yields by area and UAE rate tools for R"
+abstract: >-
+  R package with three parts. Makani: offline conversion between Dubai Makani numbers, WGS 84 coordinates and MGRS
+  references, with the same steps and test vectors as the makani library for JavaScript and Python. Yields: the area
+  table of the study of net rental yields of Dubai apartments, and a function that takes a yield from gross to net
+  of the service charge. Rates: every change of the Central Bank of the UAE Base Rate with its source, and a level-
+  payment mortgage calculator with a rate sensitivity table.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://github.com/taza-ae/taza-dubai-r"
+repository-code: "https://github.com/taza-ae/taza-dubai-r"
+license: MIT
+keywords:
+  - Makani
+  - Dubai
+  - UAE
+  - R
+  - rental yield
+  - service charge
+  - EIBOR
+  - Base Rate
+  - mortgage
