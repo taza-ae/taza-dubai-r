@@ -1,2 +1,8 @@
 ^\.github$
 ^README\.md$
+^CITATION\.cff$
+^\.zenodo\.json$
+^llms\.txt$
+^NOTICE$
+^LICENSE\.md$
+^img$
