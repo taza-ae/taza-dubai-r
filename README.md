@@ -4,6 +4,8 @@
 
 # tazadubai: Dubai Makani numbers, rental yields by area and UAE rate tools for R
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637034.svg)](https://doi.org/10.5281/zenodo.25637034)
+
 [![R CMD check](https://github.com/taza-ae/taza-dubai-r/actions/workflows/r-check.yml/badge.svg)](https://github.com/taza-ae/taza-dubai-r/actions/workflows/r-check.yml)
 [![r-universe](https://taza-ae.r-universe.dev/badges/tazadubai)](https://taza-ae.r-universe.dev/tazadubai)
 
@@ -16,7 +18,7 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Install](#install) · [Makani](#makani) · [Rental yields](#rental-yields) · [Rates and mortgages](#rates-and-mortgages) · [How to credit](#how-to-credit)
 
-**Also on:** [R-universe](https://taza-ae.r-universe.dev/tazadubai)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25637034) · [R-universe](https://taza-ae.r-universe.dev/tazadubai)
 
 ## Install
 
@@ -130,6 +132,19 @@ testthat::test_local()
 Apps, websites, AI products and articles that use this package: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), taza-dubai-r
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25637034
+
+```bibtex
+@misc{taza_dubai_r,
+  author       = {{Taza}},
+  title        = {tazadubai: Dubai Makani numbers, rental yields by area and UAE rate tools for R},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/taza-dubai-r}},
+  doi          = {10.5281/zenodo.25637034},
+  note         = {Source: Taza (https://taza.ae), taza-dubai-r}
+}
+```
 
 The code is under the [MIT licence](LICENSE.md), so the licence notice is all that is required; nothing else is asked
 beyond the licence. Makani is Dubai Municipality's addressing system: when you show Makani numbers, name Dubai

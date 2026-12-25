@@ -16,6 +16,7 @@ version: "1.0.0"
 date-released: "2026-12-25"
 url: "https://github.com/taza-ae/taza-dubai-r"
 repository-code: "https://github.com/taza-ae/taza-dubai-r"
+doi: "10.5281/zenodo.25637034"
 license: MIT
 keywords:
   - Makani
