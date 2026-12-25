@@ -1,0 +1,20 @@
+Package: tazadubai
+Title: Dubai Makani Coordinates, Net Rental Yields, and UAE Rate Tools
+Version: 1.0.0
+Authors@R: person("Taza", email = "info@taza.ae", role = c("aut", "cre"))
+Description: Provides offline conversion between Dubai 10-digit Makani building
+    entrance numbers, WGS 84 coordinates, and MGRS Zone 40R references using the
+    Krueger Transverse Mercator series with Dubai mainland and Hatta enclave
+    disambiguation. Also includes reproducible Central Bank of the UAE (CBUAE)
+    Base Rate series, EIBOR mortgage payment sensitivity calculators, and Dubai
+    apartment gross-to-net rental yield benchmarks after building service
+    charges.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://taza.ae/open-data/,
+    https://taza.ae/,
+    https://github.com/taza-ae/taza-dubai-r
+BugReports: https://github.com/taza-ae/taza-dubai-r/issues
