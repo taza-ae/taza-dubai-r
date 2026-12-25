@@ -1,6 +1,6 @@
 {
   "title": "tazadubai: Dubai Makani numbers, rental yields by area and UAE rate tools for R",
-  "description": "<p>R package: Dubai Makani numbers to coordinates and back, offline; rental yields of Dubai apartments by area; the UAE Base Rate and a mortgage payment calculator. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-dubai-r.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>R package: Dubai Makani numbers to coordinates and back, offline; rental yields of Dubai apartments by area; the UAE Base Rate and a mortgage payment calculator. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-dubai-r.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "upload_type": "software",
   "creators": [
     {
